@@ -1,0 +1,1164 @@
+{
+  "data_audit": {
+    "n_rows_raw": 200,
+    "n_rows_clean": 200,
+    "missing_before_cleaning": {
+      "TV": 0,
+      "Radio": 0,
+      "Newspaper": 0,
+      "Sales": 0
+    },
+    "missing_after_cleaning": {
+      "TV": 0,
+      "Radio": 0,
+      "Newspaper": 0,
+      "Sales": 0
+    },
+    "duplicate_rows_removed": 0,
+    "negative_value_counts": {
+      "TV": 0,
+      "Radio": 0,
+      "Newspaper": 0,
+      "Sales": 0
+    },
+    "invalid_rows_removed": 0,
+    "iqr_outliers": {
+      "TV": {
+        "count": 0,
+        "lower_bound": -142.3,
+        "upper_bound": 435.5,
+        "indices": []
+      },
+      "Radio": {
+        "count": 0,
+        "lower_bound": -29.85,
+        "upper_bound": 76.35,
+        "indices": []
+      },
+      "Newspaper": {
+        "count": 2,
+        "lower_bound": -35.775,
+        "upper_bound": 93.625,
+        "indices": [
+          16,
+          101
+        ]
+      },
+      "Sales": {
+        "count": 0,
+        "lower_bound": -0.1625,
+        "upper_bound": 27.9375,
+        "indices": []
+      }
+    }
+  },
+  "eda_statistics": {
+    "descriptive_stats": {
+      "TV": {
+        "count": 200.0,
+        "mean": 147.0425,
+        "std": 85.8542,
+        "min": 0.7,
+        "25%": 74.375,
+        "50%": 149.75,
+        "75%": 218.825,
+        "max": 296.4,
+        "skewness": -0.0699,
+        "kurtosis": -1.2265
+      },
+      "Radio": {
+        "count": 200.0,
+        "mean": 23.264,
+        "std": 14.8468,
+        "min": 0.0,
+        "25%": 9.975,
+        "50%": 22.9,
+        "75%": 36.525,
+        "max": 49.6,
+        "skewness": 0.0942,
+        "kurtosis": -1.2604
+      },
+      "Newspaper": {
+        "count": 200.0,
+        "mean": 30.554,
+        "std": 21.7786,
+        "min": 0.3,
+        "25%": 12.75,
+        "50%": 25.75,
+        "75%": 45.1,
+        "max": 114.0,
+        "skewness": 0.8947,
+        "kurtosis": 0.6495
+      },
+      "Sales": {
+        "count": 200.0,
+        "mean": 14.0225,
+        "std": 5.2175,
+        "min": 1.6,
+        "25%": 10.375,
+        "50%": 12.9,
+        "75%": 17.4,
+        "max": 27.0,
+        "skewness": 0.4076,
+        "kurtosis": -0.4089
+      },
+      "Total_Spend": {
+        "count": 200.0,
+        "mean": 200.8605,
+        "std": 92.9852,
+        "min": 11.7,
+        "25%": 123.55,
+        "50%": 207.35,
+        "75%": 281.125,
+        "max": 433.6,
+        "skewness": 0.0495,
+        "kurtosis": -0.9268
+      },
+      "TV_x_Radio": {
+        "count": 200.0,
+        "mean": 3490.3099,
+        "std": 3360.7401,
+        "min": 0.0,
+        "25%": 773.445,
+        "50%": 2069.065,
+        "75%": 5516.1975,
+        "max": 13540.41,
+        "skewness": 1.0134,
+        "kurtosis": 0.0468
+      }
+    },
+    "pearson_corr_with_sales": {
+      "TV": 0.7822,
+      "Radio": 0.5762,
+      "Newspaper": 0.2283,
+      "Sales": 1.0,
+      "Total_Spend": 0.8677,
+      "TV_x_Radio": 0.9639
+    },
+    "spearman_corr_with_sales": {
+      "TV": 0.8006,
+      "Radio": 0.5543,
+      "Newspaper": 0.1949,
+      "Sales": 1.0,
+      "Total_Spend": 0.877,
+      "TV_x_Radio": 0.9717
+    },
+    "ols_statistical_test": {
+      "r_squared": 0.8972,
+      "adj_r_squared": 0.8956,
+      "f_statistic": 570.27,
+      "f_pvalue": 1.575227256092474e-96,
+      "coefficients": {
+        "const": {
+          "coef": 2.93889,
+          "std_err": 0.31191,
+          "t_stat": 9.422,
+          "p_value": 1.2672945051312962e-17
+        },
+        "TV": {
+          "coef": 0.04576,
+          "std_err": 0.00139,
+          "t_stat": 32.809,
+          "p_value": 1.5099599548141366e-81
+        },
+        "Radio": {
+          "coef": 0.18853,
+          "std_err": 0.00861,
+          "t_stat": 21.893,
+          "p_value": 1.505338920575842e-54
+        },
+        "Newspaper": {
+          "coef": -0.00104,
+          "std_err": 0.00587,
+          "t_stat": -0.177,
+          "p_value": 0.859915050080575
+        }
+      }
+    },
+    "segment_means": {
+      "High Budget": {
+        "TV": 239.515,
+        "Radio": 27.758,
+        "Newspaper": 38.021,
+        "Sales": 18.963,
+        "Total_Spend": 305.294
+      },
+      "Low Budget": {
+        "TV": 51.841,
+        "Radio": 19.237,
+        "Newspaper": 24.375,
+        "Sales": 8.979,
+        "Total_Spend": 95.453
+      },
+      "Medium Budget": {
+        "TV": 151.32,
+        "Radio": 22.845,
+        "Newspaper": 29.322,
+        "Sales": 14.206,
+        "Total_Spend": 203.486
+      }
+    }
+  },
+  "model_metadata": {
+    "best_model_name": "Domain_ElasticNet",
+    "selection_criterion": "Lowest 5x5 RepeatedKFold CV RMSE on training set",
+    "train_size": 160,
+    "test_size": 40,
+    "feature_columns": [
+      "TV",
+      "Radio",
+      "Newspaper"
+    ],
+    "target_column": "Sales",
+    "best_model_summary": {
+      "model_name": "Domain_ElasticNet",
+      "best_params": {
+        "features__include_newspaper": false,
+        "model__alpha": 0.005,
+        "model__l1_ratio": 0.9
+      },
+      "fit_seconds": 1.125,
+      "cv_rmse_mean": 0.3215,
+      "cv_rmse_std": 0.0434,
+      "cv_mae_mean": 0.2493,
+      "cv_mae_std": 0.0344,
+      "cv_r2_mean": 0.99613,
+      "cv_r2_std": 0.00095,
+      "train_rmse": 0.3035,
+      "train_r2": 0.99669,
+      "test_rmse": 0.328,
+      "test_mae": 0.2645,
+      "test_r2": 0.99553,
+      "test_mape_pct": 2.117,
+      "test_max_error": 0.7942
+    },
+    "leaderboard": [
+      {
+        "model_name": "Domain_ElasticNet",
+        "best_params": {
+          "features__include_newspaper": false,
+          "model__alpha": 0.005,
+          "model__l1_ratio": 0.9
+        },
+        "fit_seconds": 1.125,
+        "cv_rmse_mean": 0.3215,
+        "cv_rmse_std": 0.0434,
+        "cv_mae_mean": 0.2493,
+        "cv_mae_std": 0.0344,
+        "cv_r2_mean": 0.99613,
+        "cv_r2_std": 0.00095,
+        "train_rmse": 0.3035,
+        "train_r2": 0.99669,
+        "test_rmse": 0.328,
+        "test_mae": 0.2645,
+        "test_r2": 0.99553,
+        "test_mape_pct": 2.117,
+        "test_max_error": 0.7942
+      },
+      {
+        "model_name": "Domain_Ridge",
+        "best_params": {
+          "features__include_interactions": true,
+          "features__include_newspaper": false,
+          "features__include_nonlinear": true,
+          "model__alpha": 0.001
+        },
+        "fit_seconds": 0.504,
+        "cv_rmse_mean": 0.3246,
+        "cv_rmse_std": 0.0425,
+        "cv_mae_mean": 0.252,
+        "cv_mae_std": 0.0324,
+        "cv_r2_mean": 0.99606,
+        "cv_r2_std": 0.00096,
+        "train_rmse": 0.2942,
+        "train_r2": 0.99689,
+        "test_rmse": 0.3265,
+        "test_mae": 0.2614,
+        "test_r2": 0.99557,
+        "test_mape_pct": 2.026,
+        "test_max_error": 0.8233
+      },
+      {
+        "model_name": "Domain_Huber",
+        "best_params": {
+          "features__include_newspaper": false,
+          "model__alpha": 0.001,
+          "model__epsilon": 1.2
+        },
+        "fit_seconds": 5.997,
+        "cv_rmse_mean": 0.329,
+        "cv_rmse_std": 0.0484,
+        "cv_mae_mean": 0.2554,
+        "cv_mae_std": 0.0305,
+        "cv_r2_mean": 0.99594,
+        "cv_r2_std": 0.00108,
+        "train_rmse": 0.2957,
+        "train_r2": 0.99686,
+        "test_rmse": 0.316,
+        "test_mae": 0.2516,
+        "test_r2": 0.99585,
+        "test_mape_pct": 1.93,
+        "test_max_error": 0.7941
+      },
+      {
+        "model_name": "Stacking_Ensemble",
+        "best_params": {
+          "base_models": [
+            "domain_ridge",
+            "poly_ridge",
+            "svr",
+            "gbr"
+          ],
+          "final_estimator": "Ridge(alpha=1.0)"
+        },
+        "fit_seconds": 19.787,
+        "cv_rmse_mean": 0.335,
+        "cv_rmse_std": 0.0485,
+        "cv_mae_mean": 0.258,
+        "cv_mae_std": 0.0325,
+        "cv_r2_mean": 0.9958,
+        "cv_r2_std": 0.00112,
+        "train_rmse": 0.2897,
+        "train_r2": 0.99698,
+        "test_rmse": 0.3287,
+        "test_mae": 0.2631,
+        "test_r2": 0.99551,
+        "test_mape_pct": 2.039,
+        "test_max_error": 0.8323
+      },
+      {
+        "model_name": "SVR_RBF",
+        "best_params": {
+          "features__include_newspaper": false,
+          "model__C": 250.0,
+          "model__epsilon": 0.25,
+          "model__gamma": 0.05
+        },
+        "fit_seconds": 5.016,
+        "cv_rmse_mean": 0.3784,
+        "cv_rmse_std": 0.0759,
+        "cv_mae_mean": 0.2867,
+        "cv_mae_std": 0.0387,
+        "cv_r2_mean": 0.9946,
+        "cv_r2_std": 0.00191,
+        "train_rmse": 0.2771,
+        "train_r2": 0.99724,
+        "test_rmse": 0.3506,
+        "test_mae": 0.2823,
+        "test_r2": 0.99489,
+        "test_mape_pct": 2.302,
+        "test_max_error": 0.7985
+      },
+      {
+        "model_name": "ExtraTrees",
+        "best_params": {
+          "features__include_newspaper": false,
+          "model__max_depth": 10,
+          "model__min_samples_leaf": 1,
+          "model__n_estimators": 300
+        },
+        "fit_seconds": 14.926,
+        "cv_rmse_mean": 0.4516,
+        "cv_rmse_std": 0.1259,
+        "cv_mae_mean": 0.3356,
+        "cv_mae_std": 0.0492,
+        "cv_r2_mean": 0.99214,
+        "cv_r2_std": 0.00459,
+        "train_rmse": 0.0372,
+        "train_r2": 0.99995,
+        "test_rmse": 0.4273,
+        "test_mae": 0.3427,
+        "test_r2": 0.99241,
+        "test_mape_pct": 2.707,
+        "test_max_error": 1.1594
+      },
+      {
+        "model_name": "RandomForest",
+        "best_params": {
+          "features__include_newspaper": false,
+          "model__max_depth": null,
+          "model__min_samples_leaf": 1,
+          "model__n_estimators": 300
+        },
+        "fit_seconds": 21.88,
+        "cv_rmse_mean": 0.5323,
+        "cv_rmse_std": 0.1286,
+        "cv_mae_mean": 0.4034,
+        "cv_mae_std": 0.0594,
+        "cv_r2_mean": 0.98915,
+        "cv_r2_std": 0.00513,
+        "train_rmse": 0.1787,
+        "train_r2": 0.99885,
+        "test_rmse": 0.5203,
+        "test_mae": 0.401,
+        "test_r2": 0.98875,
+        "test_mape_pct": 3.14,
+        "test_max_error": 1.405
+      },
+      {
+        "model_name": "GradientBoosting",
+        "best_params": {
+          "features__include_newspaper": true,
+          "model__learning_rate": 0.04,
+          "model__max_depth": 3,
+          "model__n_estimators": 250,
+          "model__subsample": 1.0
+        },
+        "fit_seconds": 17.811,
+        "cv_rmse_mean": 0.5439,
+        "cv_rmse_std": 0.1072,
+        "cv_mae_mean": 0.399,
+        "cv_mae_std": 0.0648,
+        "cv_r2_mean": 0.98886,
+        "cv_r2_std": 0.00408,
+        "train_rmse": 0.0931,
+        "train_r2": 0.99969,
+        "test_rmse": 0.5289,
+        "test_mae": 0.3918,
+        "test_r2": 0.98837,
+        "test_mape_pct": 3.175,
+        "test_max_error": 1.2335
+      },
+      {
+        "model_name": "Polynomial_Ridge",
+        "best_params": {
+          "model__alpha": 0.05,
+          "poly__degree": 3
+        },
+        "fit_seconds": 0.47,
+        "cv_rmse_mean": 0.6069,
+        "cv_rmse_std": 0.2013,
+        "cv_mae_mean": 0.3976,
+        "cv_mae_std": 0.0602,
+        "cv_r2_mean": 0.98559,
+        "cv_r2_std": 0.00859,
+        "train_rmse": 0.4837,
+        "train_r2": 0.99159,
+        "test_rmse": 0.4525,
+        "test_mae": 0.363,
+        "test_r2": 0.99149,
+        "test_mape_pct": 3.026,
+        "test_max_error": 1.3362
+      },
+      {
+        "model_name": "OLS_Linear_Baseline",
+        "best_params": {},
+        "fit_seconds": 0.18,
+        "cv_rmse_mean": 1.7288,
+        "cv_rmse_std": 0.283,
+        "cv_mae_mean": 1.3171,
+        "cv_mae_std": 0.168,
+        "cv_r2_mean": 0.88853,
+        "cv_r2_std": 0.02992,
+        "train_rmse": 1.6854,
+        "train_r2": 0.89789,
+        "test_rmse": 1.6434,
+        "test_mae": 1.3306,
+        "test_r2": 0.88776,
+        "test_mape_pct": 11.238,
+        "test_max_error": 4.2649
+      },
+      {
+        "model_name": "Dummy_Mean_Baseline",
+        "best_params": {},
+        "fit_seconds": 0.063,
+        "cv_rmse_mean": 5.2812,
+        "cv_rmse_std": 0.3977,
+        "cv_mae_mean": 4.357,
+        "cv_mae_std": 0.396,
+        "cv_r2_mean": -0.02408,
+        "cv_r2_std": 0.03276,
+        "train_rmse": 5.2743,
+        "train_r2": 0.0,
+        "test_rmse": 4.9174,
+        "test_mae": 4.0002,
+        "test_r2": -0.00491,
+        "test_mape_pct": 30.767,
+        "test_max_error": 11.4462
+      }
+    ]
+  },
+  "bootstrap_95_ci": {
+    "rmse": {
+      "point": 0.328,
+      "ci_95_low": 0.2562,
+      "ci_95_high": 0.3999
+    },
+    "mae": {
+      "point": 0.2645,
+      "ci_95_low": 0.21,
+      "ci_95_high": 0.3275
+    },
+    "r2": {
+      "point": 0.9955,
+      "ci_95_low": 0.9915,
+      "ci_95_high": 0.9974
+    }
+  },
+  "slice_error_analysis": {
+    "Low Spend Tier": {
+      "n_samples": 14,
+      "rmse": 0.3443,
+      "mae": 0.2802,
+      "mean_bias": 0.0567,
+      "r2": 0.9509
+    },
+    "Medium Spend Tier": {
+      "n_samples": 13,
+      "rmse": 0.3856,
+      "mae": 0.3089,
+      "mean_bias": 0.0916,
+      "r2": 0.9829
+    },
+    "High Spend Tier": {
+      "n_samples": 13,
+      "rmse": 0.2339,
+      "mae": 0.2032,
+      "mean_bias": -0.0303,
+      "r2": 0.9968
+    }
+  },
+  "permutation_importance": {
+    "TV": {
+      "importance_mean": 4.5963,
+      "importance_std": 0.5476
+    },
+    "Radio": {
+      "importance_mean": 4.2758,
+      "importance_std": 0.4758
+    },
+    "Newspaper": {
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    }
+  },
+  "marketing_sensitivity": {
+    "median_baseline_spend": {
+      "TV": 149.75,
+      "Radio": 22.9,
+      "Newspaper": 25.75
+    },
+    "median_baseline_predicted_sales": 14.569,
+    "marginal_sales_per_1k_at_median": {
+      "TV": 0.0364,
+      "Radio": 0.202,
+      "Newspaper": 0.0
+    },
+    "sensitivity_curves": {
+      "TV": [
+        {
+          "spend": 0.7,
+          "predicted_sales": 1.6749
+        },
+        {
+          "spend": 6.73,
+          "predicted_sales": 5.0207
+        },
+        {
+          "spend": 12.77,
+          "predicted_sales": 6.3796
+        },
+        {
+          "spend": 18.8,
+          "predicted_sales": 7.2868
+        },
+        {
+          "spend": 24.84,
+          "predicted_sales": 7.9876
+        },
+        {
+          "spend": 30.87,
+          "predicted_sales": 8.5697
+        },
+        {
+          "spend": 36.91,
+          "predicted_sales": 9.0744
+        },
+        {
+          "spend": 42.94,
+          "predicted_sales": 9.5248
+        },
+        {
+          "spend": 48.98,
+          "predicted_sales": 9.9349
+        },
+        {
+          "spend": 55.01,
+          "predicted_sales": 10.3138
+        },
+        {
+          "spend": 61.05,
+          "predicted_sales": 10.668
+        },
+        {
+          "spend": 67.08,
+          "predicted_sales": 11.0021
+        },
+        {
+          "spend": 73.12,
+          "predicted_sales": 11.3195
+        },
+        {
+          "spend": 79.15,
+          "predicted_sales": 11.6228
+        },
+        {
+          "spend": 85.19,
+          "predicted_sales": 11.914
+        },
+        {
+          "spend": 91.22,
+          "predicted_sales": 12.1949
+        },
+        {
+          "spend": 97.26,
+          "predicted_sales": 12.4666
+        },
+        {
+          "spend": 103.29,
+          "predicted_sales": 12.7303
+        },
+        {
+          "spend": 109.32,
+          "predicted_sales": 12.9869
+        },
+        {
+          "spend": 115.36,
+          "predicted_sales": 13.2372
+        },
+        {
+          "spend": 121.39,
+          "predicted_sales": 13.4817
+        },
+        {
+          "spend": 127.43,
+          "predicted_sales": 13.7211
+        },
+        {
+          "spend": 133.46,
+          "predicted_sales": 13.9558
+        },
+        {
+          "spend": 139.5,
+          "predicted_sales": 14.1862
+        },
+        {
+          "spend": 145.53,
+          "predicted_sales": 14.4127
+        },
+        {
+          "spend": 151.57,
+          "predicted_sales": 14.6356
+        },
+        {
+          "spend": 157.6,
+          "predicted_sales": 14.8551
+        },
+        {
+          "spend": 163.64,
+          "predicted_sales": 15.0716
+        },
+        {
+          "spend": 169.67,
+          "predicted_sales": 15.2853
+        },
+        {
+          "spend": 175.71,
+          "predicted_sales": 15.4962
+        },
+        {
+          "spend": 181.74,
+          "predicted_sales": 15.7048
+        },
+        {
+          "spend": 187.78,
+          "predicted_sales": 15.9109
+        },
+        {
+          "spend": 193.81,
+          "predicted_sales": 16.1149
+        },
+        {
+          "spend": 199.84,
+          "predicted_sales": 16.3169
+        },
+        {
+          "spend": 205.88,
+          "predicted_sales": 16.517
+        },
+        {
+          "spend": 211.91,
+          "predicted_sales": 16.7152
+        },
+        {
+          "spend": 217.95,
+          "predicted_sales": 16.9117
+        },
+        {
+          "spend": 223.98,
+          "predicted_sales": 17.1066
+        },
+        {
+          "spend": 230.02,
+          "predicted_sales": 17.3
+        },
+        {
+          "spend": 236.05,
+          "predicted_sales": 17.4919
+        },
+        {
+          "spend": 242.09,
+          "predicted_sales": 17.6825
+        },
+        {
+          "spend": 248.12,
+          "predicted_sales": 17.8717
+        },
+        {
+          "spend": 254.16,
+          "predicted_sales": 18.0597
+        },
+        {
+          "spend": 260.19,
+          "predicted_sales": 18.2465
+        },
+        {
+          "spend": 266.23,
+          "predicted_sales": 18.4321
+        },
+        {
+          "spend": 272.26,
+          "predicted_sales": 18.6167
+        },
+        {
+          "spend": 278.3,
+          "predicted_sales": 18.8002
+        },
+        {
+          "spend": 284.33,
+          "predicted_sales": 18.9827
+        },
+        {
+          "spend": 290.37,
+          "predicted_sales": 19.1643
+        },
+        {
+          "spend": 296.4,
+          "predicted_sales": 19.3449
+        }
+      ],
+      "Radio": [
+        {
+          "spend": 0.0,
+          "predicted_sales": 10.1143
+        },
+        {
+          "spend": 1.01,
+          "predicted_sales": 10.3062
+        },
+        {
+          "spend": 2.02,
+          "predicted_sales": 10.4986
+        },
+        {
+          "spend": 3.04,
+          "predicted_sales": 10.6914
+        },
+        {
+          "spend": 4.05,
+          "predicted_sales": 10.8847
+        },
+        {
+          "spend": 5.06,
+          "predicted_sales": 11.0784
+        },
+        {
+          "spend": 6.07,
+          "predicted_sales": 11.2726
+        },
+        {
+          "spend": 7.09,
+          "predicted_sales": 11.4673
+        },
+        {
+          "spend": 8.1,
+          "predicted_sales": 11.6624
+        },
+        {
+          "spend": 9.11,
+          "predicted_sales": 11.858
+        },
+        {
+          "spend": 10.12,
+          "predicted_sales": 12.0541
+        },
+        {
+          "spend": 11.13,
+          "predicted_sales": 12.2506
+        },
+        {
+          "spend": 12.15,
+          "predicted_sales": 12.4476
+        },
+        {
+          "spend": 13.16,
+          "predicted_sales": 12.6451
+        },
+        {
+          "spend": 14.17,
+          "predicted_sales": 12.843
+        },
+        {
+          "spend": 15.18,
+          "predicted_sales": 13.0414
+        },
+        {
+          "spend": 16.2,
+          "predicted_sales": 13.2402
+        },
+        {
+          "spend": 17.21,
+          "predicted_sales": 13.4395
+        },
+        {
+          "spend": 18.22,
+          "predicted_sales": 13.6393
+        },
+        {
+          "spend": 19.23,
+          "predicted_sales": 13.8395
+        },
+        {
+          "spend": 20.24,
+          "predicted_sales": 14.0402
+        },
+        {
+          "spend": 21.26,
+          "predicted_sales": 14.2413
+        },
+        {
+          "spend": 22.27,
+          "predicted_sales": 14.443
+        },
+        {
+          "spend": 23.28,
+          "predicted_sales": 14.6451
+        },
+        {
+          "spend": 24.29,
+          "predicted_sales": 14.8476
+        },
+        {
+          "spend": 25.31,
+          "predicted_sales": 15.0506
+        },
+        {
+          "spend": 26.32,
+          "predicted_sales": 15.2541
+        },
+        {
+          "spend": 27.33,
+          "predicted_sales": 15.458
+        },
+        {
+          "spend": 28.34,
+          "predicted_sales": 15.6624
+        },
+        {
+          "spend": 29.36,
+          "predicted_sales": 15.8673
+        },
+        {
+          "spend": 30.37,
+          "predicted_sales": 16.0726
+        },
+        {
+          "spend": 31.38,
+          "predicted_sales": 16.2784
+        },
+        {
+          "spend": 32.39,
+          "predicted_sales": 16.4846
+        },
+        {
+          "spend": 33.4,
+          "predicted_sales": 16.6914
+        },
+        {
+          "spend": 34.42,
+          "predicted_sales": 16.8985
+        },
+        {
+          "spend": 35.43,
+          "predicted_sales": 17.1062
+        },
+        {
+          "spend": 36.44,
+          "predicted_sales": 17.3143
+        },
+        {
+          "spend": 37.45,
+          "predicted_sales": 17.5229
+        },
+        {
+          "spend": 38.47,
+          "predicted_sales": 17.7319
+        },
+        {
+          "spend": 39.48,
+          "predicted_sales": 17.9414
+        },
+        {
+          "spend": 40.49,
+          "predicted_sales": 18.1513
+        },
+        {
+          "spend": 41.5,
+          "predicted_sales": 18.3618
+        },
+        {
+          "spend": 42.51,
+          "predicted_sales": 18.5726
+        },
+        {
+          "spend": 43.53,
+          "predicted_sales": 18.784
+        },
+        {
+          "spend": 44.54,
+          "predicted_sales": 18.9958
+        },
+        {
+          "spend": 45.55,
+          "predicted_sales": 19.2081
+        },
+        {
+          "spend": 46.56,
+          "predicted_sales": 19.4208
+        },
+        {
+          "spend": 47.58,
+          "predicted_sales": 19.634
+        },
+        {
+          "spend": 48.59,
+          "predicted_sales": 19.8477
+        },
+        {
+          "spend": 49.6,
+          "predicted_sales": 20.0618
+        }
+      ],
+      "Newspaper": [
+        {
+          "spend": 0.3,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 2.62,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 4.94,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 7.26,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 9.58,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 11.9,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 14.22,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 16.54,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 18.86,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 21.18,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 23.5,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 25.82,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 28.14,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 30.47,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 32.79,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 35.11,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 37.43,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 39.75,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 42.07,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 44.39,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 46.71,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 49.03,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 51.35,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 53.67,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 55.99,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 58.31,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 60.63,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 62.95,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 65.27,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 67.59,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 69.91,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 72.23,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 74.55,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 76.87,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 79.19,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 81.51,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 83.83,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 86.16,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 88.48,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 90.8,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 93.12,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 95.44,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 97.76,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 100.08,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 102.4,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 104.72,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 107.04,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 109.36,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 111.68,
+          "predicted_sales": 14.5688
+        },
+        {
+          "spend": 114.0,
+          "predicted_sales": 14.5688
+        }
+      ]
+    },
+    "optimal_allocation_at_median_budget": {
+      "total_budget": 207.35,
+      "TV": 157.75,
+      "Radio": 49.6,
+      "Newspaper": 0.0,
+      "predicted_sales": 20.569,
+      "lift_vs_median_mix": 6.0
+    }
+  }
+}

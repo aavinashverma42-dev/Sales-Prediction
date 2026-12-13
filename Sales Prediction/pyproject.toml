@@ -1,0 +1,10 @@
+[project]
+name = "codealpha-sales-prediction"
+version = "1.0.0"
+description = "End-to-end Sales Prediction and Marketing Strategy Analytics (CodeAlpha Task 4)"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
